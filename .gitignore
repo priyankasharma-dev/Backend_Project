@@ -12,6 +12,7 @@ coverage/
 .yarn-integrity
 .env
 .env
+.env.sample
 .cache
 .parcel-cache
 .next
